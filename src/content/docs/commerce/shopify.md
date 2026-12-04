@@ -3,6 +3,7 @@ title: Connect Shopify
 description: Link your Shopify store so Fufa imports your products and orders, your AI agents can recommend products and look up orders, and your website chat runs on your storefront.
 sidebar:
   order: 1
+video: https://youtu.be/CFFRJgdAg6M
 ---
 
 Your Shopify store is connected to Fufa. Fufa imports your catalogue and orders and keeps them in sync, so your team and your AI agents see the same products, stock and order status as your store.

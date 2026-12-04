@@ -3,6 +3,7 @@ title: Connect Fufa to Claude
 description: Add the Fufa MCP server to Claude as a custom connector, sign in with your Fufa account, and ask Claude about your agents, chats and campaigns.
 sidebar:
   order: 2
+video: https://youtu.be/RR0pCQXba0E
 ---
 
 Claude is connected to your Fufa workspace through the Fufa MCP server. You can ask Claude about your AI agents, conversations, campaigns, contacts and orders in plain language, and let it act on them, without opening Fufa.

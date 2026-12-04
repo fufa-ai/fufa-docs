@@ -303,9 +303,10 @@ starlight-toc a[aria-current='true'] { color: var(--sl-color-accent-high); borde
 :root[data-theme='light'] { --sl-color-hairline-light: oklch(0.93 0.008 80); --sl-color-hairline: oklch(0.9 0.01 80); }
 :root[data-theme='light'] .sidebar-content ul ul a[aria-current='page'], :root[data-theme='light'] .sidebar-content ul ul a[aria-current='page']:hover { background: var(--sl-color-accent-low); color: var(--sl-color-accent-high); }
 
-/* ---------- Screenshots and clips (captured by scripts/capture) ---------- */
+/* ---------- Screenshots and clips (captured by scripts/capture), and YouTube videos ---------- */
 .sl-markdown-content img.fd-screen,
-.sl-markdown-content video.fd-clip {
+.sl-markdown-content video.fd-clip,
+.sl-markdown-content iframe.fd-video {
 	display: block;
 	height: auto;
 	border: 1px solid var(--sl-color-hairline);
@@ -318,6 +319,11 @@ starlight-toc a[aria-current='true'] { color: var(--sl-color-accent-high); borde
 	aspect-ratio: 1180 / 760;
 	margin-block: 1rem 1.5rem;
 }
+.sl-markdown-content iframe.fd-video {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	margin-block: 1rem 1.5rem;
+}
 .sl-markdown-content p:has(> img.fd-screen) {
 	margin-block: 1rem 1.5rem;
 }
@@ -325,7 +331,8 @@ starlight-toc a[aria-current='true'] { color: var(--sl-color-accent-high); borde
 	margin-block: 0.75rem 1.25rem;
 }
 :root[data-theme='dark'] .sl-markdown-content img.fd-screen,
-:root[data-theme='dark'] .sl-markdown-content video.fd-clip {
+:root[data-theme='dark'] .sl-markdown-content video.fd-clip,
+:root[data-theme='dark'] .sl-markdown-content iframe.fd-video {
 	border-color: oklch(1 0 0 / 0.1);
 	box-shadow: 0 16px 40px -16px oklch(0 0 0 / 0.7);
 }

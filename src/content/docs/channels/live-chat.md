@@ -3,6 +3,7 @@ title: Add live chat to your website
 description: Create a Fufa chat widget, style it to your brand, and paste one script tag on your site, or turn on the Shopify app embed, so visitors can chat with you and your agent.
 sidebar:
   order: 2
+video: https://youtu.be/r2JgvtYqA4o
 ---
 
 A chat button appears on your website. Visitors open it to message you, and every conversation lands in your Fufa inbox, where you or an AI agent reply.

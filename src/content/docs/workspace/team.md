@@ -3,6 +3,7 @@ title: Invite your team
 description: Invite teammates by email, give each one a role (Admin, Supervisor or Agent), and choose which inboxes they can work in.
 sidebar:
   order: 1
+video: https://youtu.be/3quA67ruy0Y
 ---
 
 Your teammates join your workspace and share the inbox. Each one has a role that sets what they can change, and an inbox list that sets which conversations they work on.

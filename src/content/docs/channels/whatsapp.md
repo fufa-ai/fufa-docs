@@ -3,6 +3,7 @@ title: Connect WhatsApp
 description: Link your WhatsApp Business number through Meta so customer messages arrive in your Fufa inbox and you can reply, send templates and run campaigns from there.
 sidebar:
   order: 1
+video: https://youtu.be/CxQmTUu8Wc0
 ---
 
 Your WhatsApp Business number is connected to a Fufa inbox. Messages customers send to that number arrive in the inbox, and replies you or an agent send go out from the same number.
