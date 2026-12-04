@@ -1,0 +1,23 @@
+---
+import { youtubeId } from '../youtube';
+
+// A page's walkthrough video. Renders nothing without a YouTube link.
+interface Props {
+	url?: string;
+	title: string;
+}
+const { url, title } = Astro.props;
+const id = url && youtubeId(url);
+---
+
+{id && (
+	<iframe
+		class="fd-video"
+		src={`https://www.youtube-nocookie.com/embed/${id}`}
+		title={title}
+		loading="lazy"
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+		referrerpolicy="strict-origin-when-cross-origin"
+		allowfullscreen
+	/>
+)}

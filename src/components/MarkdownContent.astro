@@ -1,0 +1,22 @@
+---
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import YouTube from './YouTube.astro';
+
+// Places the page's `video` after the intro, just before the first section.
+const { title, video } = Astro.locals.starlightRoute.entry.data;
+const html = video ? await Astro.slots.render('default') : '';
+const section = html.search(/(<div[^>]*sl-heading-wrapper[^>]*>\s*)?<h2/);
+const at = section < 0 ? html.length : section;
+---
+
+<Default>
+	{video ? (
+		<Fragment>
+			<Fragment set:html={html.slice(0, at)} />
+			<YouTube url={video} title={`Video: ${title}`} />
+			<Fragment set:html={html.slice(at)} />
+		</Fragment>
+	) : (
+		<slot />
+	)}
+</Default>
