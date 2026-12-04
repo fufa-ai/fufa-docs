@@ -3,6 +3,7 @@ title: Create a workspace
 description: Sign up with your email or Google, name your workspace, and Fufa opens your inbox with a setup thread that connects your store and creates your website chat.
 sidebar:
   order: 1
+video: https://youtu.be/ZWjvWIGWQ1g
 ---
 
 You end up with a Fufa workspace and an inbox. A setup thread from Fufa is pinned at the top of the inbox. It connects your Shopify store, creates a website chat that knows your catalogue, and tells you when the chat is live on your site.

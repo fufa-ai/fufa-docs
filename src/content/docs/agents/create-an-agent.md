@@ -3,6 +3,7 @@ title: Create an agent
 description: Describe what your AI agent should do, and Fufa writes its instructions, tone and boundaries. Then you teach it your content, test it in the chat, and turn it on per channel.
 sidebar:
   order: 1
+video: https://youtu.be/x98nzjxPQlk
 ---
 
 You have an AI agent that answers customers on the channels you choose. It uses your instructions, your knowledge and, if you sell on Shopify, your live catalogue and orders. When it can't help, it hands the conversation to your team.
