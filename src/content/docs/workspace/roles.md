@@ -3,6 +3,7 @@ title: Roles and permissions
 description: See exactly what the Owner, Admin, Supervisor and Agent roles can view, create, change and delete in Fufa, so you give each teammate the right access.
 sidebar:
   order: 2
+video: https://youtu.be/p7uJobEY5mY
 ---
 
 You know what each role can do before you give it to a teammate. Every person in a workspace has one role. A section of Fufa that a role can't use is hidden from that person's sidebar.

@@ -3,6 +3,7 @@ title: Connect your tools
 description: Connect Google Sheets to Fufa from Settings → Integrations, so your workflows can look up rows in a sheet or add a new row for every order or lead.
 sidebar:
   order: 5
+video: https://youtu.be/Oqyr-sXBbPI
 ---
 
 Your Fufa workflows can read from and write to your other tools. For example, a workflow can add a row to a Google Sheet for every new lead, or look up a customer's details in a sheet before replying.

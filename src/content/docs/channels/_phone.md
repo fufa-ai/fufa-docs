@@ -3,6 +3,7 @@ title: Connect a phone number
 description: Connect a phone number to a Fufa inbox, from your own carrier's SIP trunk or an existing Retell account, and choose which voice agent answers calls to it.
 sidebar:
   order: 6
+video: https://youtu.be/CJPfiavK0Hs
 ---
 
 Calls to your phone number are answered by a Fufa voice agent. The number is connected to an inbox, and you choose which agent picks up.

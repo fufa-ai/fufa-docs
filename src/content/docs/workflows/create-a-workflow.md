@@ -3,6 +3,7 @@ title: Build a custom workflow
 description: Build your own automation on the workflow canvas from a template or from scratch, with a trigger, actions, conditions and waits, then test it and publish it.
 sidebar:
   order: 3
+video: https://youtu.be/OfKbsDVvpIQ
 ---
 
 You have your own automation, built step by step on a canvas. For example: when a customer asks about wholesale, tag them, assign the conversation to your sales lead, and send a WhatsApp template.

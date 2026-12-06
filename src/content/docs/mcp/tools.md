@@ -3,6 +3,7 @@ title: What you can do with Fufa MCP
 description: Every tool the Fufa MCP server gives Claude and other AI clients, in one line each, and which ones only read, which change things and which ask first.
 sidebar:
   order: 1
+video: https://youtu.be/0JEaN6nnzS0
 ---
 
 The Fufa MCP server lets an AI client such as Claude work in your Fufa workspace for you. It can read and change your agents, conversations, contacts, campaigns, WhatsApp templates, workflows and reports. This page lists every tool it offers, in one line each, so you know what to ask for.

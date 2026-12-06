@@ -3,6 +3,7 @@ title: Design email templates
 description: Build branded emails from ready-made blocks such as products, order summaries and discount codes, then send them from the inbox or from your workflows.
 sidebar:
   order: 5
+video: https://youtu.be/Kw9n1LAX9b8
 ---
 
 You have branded emails, such as a welcome, a seasonal sale or an abandoned cart reminder, built from ready-made blocks. You send them from an email conversation in the inbox, or automatically from a [workflow](/workflows/how-workflows-run/).

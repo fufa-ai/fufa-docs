@@ -3,6 +3,7 @@ title: Billing and credits
 description: Choose or change your Fufa plan, see your available credits, buy more when you run low, and understand what uses credits, such as AI replies and voice calls.
 sidebar:
   order: 3
+video: https://youtu.be/DfWnBw5aW04
 ---
 
 You're on the plan that fits your business, and you know how many credits you have left. Credits pay for the AI work in Fufa, such as AI agent replies and voice calls.

@@ -3,6 +3,7 @@ title: Build reports and dashboards
 description: Use the ready-made dashboards for support, your AI agent, campaigns, revenue and automations, or build your own reports and pin them to a dashboard.
 sidebar:
   order: 1
+video: https://youtu.be/Sd3WULCFsiU
 ---
 
 You see how your business is doing in Fufa: how fast your team answers, what your AI agent resolves, how campaigns are read, and where revenue comes from. Ready-made dashboards are there from the start, and you can build your own.

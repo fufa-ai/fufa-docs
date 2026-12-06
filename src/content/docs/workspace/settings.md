@@ -3,6 +3,7 @@ title: Workspace settings and brand kit
 description: Set your own name, photo and language, your workspace's name and logo, and the brand kit of logo, colours, font and footer that every Fufa email uses.
 sidebar:
   order: 4
+video: https://youtu.be/PxTYe14HjlQ
 ---
 
 Your profile, your workspace and your emails look the way you want. Customers and teammates see your name and photo, and every email Fufa sends carries your brand.

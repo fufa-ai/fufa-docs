@@ -3,6 +3,7 @@ title: How workflows run
 description: Understand how a Fufa workflow starts from a trigger, moves through actions, conditions and waits, and how to follow every run step by step in All Runs.
 sidebar:
   order: 1
+video: https://youtu.be/CLf8xD4UXck
 ---
 
 You know what makes a workflow start, what it does at each step, and where to see what happened on every run. Workflows do repetitive work on their own, such as confirming orders or following up on abandoned carts.

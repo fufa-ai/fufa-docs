@@ -3,6 +3,7 @@ title: Connect Instagram
 description: Link your Instagram professional account through Meta so direct messages arrive in your Fufa inbox, where you or your AI agent reply.
 sidebar:
   order: 3
+video: https://youtu.be/9DYdhyViFzE
 ---
 
 Your Instagram account is connected to a Fufa inbox. Direct messages customers send you arrive in the inbox, and your replies go back to them in Instagram.
