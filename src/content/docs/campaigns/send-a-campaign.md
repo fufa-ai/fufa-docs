@@ -3,6 +3,7 @@ title: Send a WhatsApp campaign
 description: Send an approved WhatsApp template to your opted-in contacts or a segment, now or at a set time, then follow delivery, reads, clicks and revenue.
 sidebar:
   order: 1
+video: https://youtu.be/K_8iSvdoMgs
 ---
 
 Your opted-in customers get a WhatsApp message from your business number. You see how many were delivered and read, who clicked, and the orders and revenue that came from it. Replies land in your inbox like any other conversation.

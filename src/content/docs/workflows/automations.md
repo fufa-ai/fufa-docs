@@ -3,6 +3,7 @@ title: Turn on pre-built automations
 description: Switch on ready-made automations for order confirmations, shipping updates and abandoned carts on WhatsApp and email, with Fufa providing the templates.
 sidebar:
   order: 2
+video: https://youtu.be/WcEaPWL20nE
 ---
 
 Your store sends the messages every customer expects, without you building anything: an order receipt, a shipping update and abandoned cart reminders. Each automation is ready-made. You choose the channel and store, and switch it on.

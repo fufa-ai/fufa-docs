@@ -3,6 +3,7 @@ title: Connect WooCommerce
 description: Connect your WooCommerce store so Fufa imports your orders, products and customers, and your AI agents and team can look them up in every conversation.
 sidebar:
   order: 2
+video: https://youtu.be/0ZVcRznSyrQ
 ---
 
 Your WooCommerce store is connected to Fufa. Orders, products and categories are imported and kept up to date, so your AI agents and your team can look up orders and recommend products in conversations.

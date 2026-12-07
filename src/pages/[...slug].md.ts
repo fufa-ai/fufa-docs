@@ -10,6 +10,6 @@ export const getStaticPaths = (async () => {
 export const GET: APIRoute = ({ props }) => {
 	const { entry } = props as { entry: Awaited<ReturnType<typeof getCollection<'docs'>>>[number] };
 	const url = `https://docs.fufa.ai/${entry.id === 'index' ? '' : `${entry.id}/`}`;
-	const body = `# ${entry.data.title}\n\n> ${entry.data.description ?? ''}\n\nSource: ${url}\n\n${(entry.body ?? '').trim()}\n`;
+	const body = `# ${entry.data.title}\n\n> ${entry.data.description ?? ''}\n\nSource: ${url}\n${entry.data.video ? `Video: ${entry.data.video}\n` : ''}\n${(entry.body ?? '').trim()}\n`;
 	return new Response(body, { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
 };

@@ -3,6 +3,7 @@ title: Connect Telegram
 description: Create a Telegram bot with BotFather and paste its token into Fufa, so messages customers send your bot arrive in your inbox.
 sidebar:
   order: 5
+video: https://youtu.be/SaEdhcNpBns
 ---
 
 Your Telegram bot is connected to a Fufa inbox. Customers who message the bot appear in the inbox, and replies from you or your AI agent are sent as the bot.

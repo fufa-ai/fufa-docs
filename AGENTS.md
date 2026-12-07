@@ -91,6 +91,16 @@ Every image comes from `scripts/capture/capture.py`, never from a manual screens
 
 - Run `python scripts/capture/capture.py <page>` from this folder with a Python that has Playwright, such as `../kb-worker/venv/bin/python`. Recording a clip creates real records in the local workspace, so use `--no-clips` while you iterate on screenshots.
 
+## Videos
+
+To give a page a YouTube walkthrough, add the link to its frontmatter. Don't paste an iframe into the page.
+
+```yaml
+video: https://youtu.be/VIDEO_ID
+```
+
+The video shows after the intro, before the first section (`src/components/MarkdownContent.astro` and `YouTube.astro`). A page without `video` shows nothing, and a link that isn't YouTube fails the build. The link is also listed in the page's `<url>.md` copy.
+
 ## What the build publishes for machines
 
 - `/llms.txt`, `/llms-full.txt`, `/llms-small.txt`, plus the sets in `astro.config.mjs`, from `starlight-llms-txt`.

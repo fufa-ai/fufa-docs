@@ -3,6 +3,7 @@ title: Connect email
 description: Give a Fufa inbox an email address, either a ready-made Fufa address or your own domain, so customer emails land in the inbox and you or your agent reply from it.
 sidebar:
   order: 4
+video: https://youtu.be/SHlyCx8tO8o
 ---
 
 Customers email an address you choose, and those emails arrive in a Fufa inbox as conversations. You or your AI agent reply from Fufa, and the reply goes out from the same address.

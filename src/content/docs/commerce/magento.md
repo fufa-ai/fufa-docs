@@ -3,6 +3,7 @@ title: Connect Magento
 description: Connect your Magento store through the Fufa webhook module and a Magento integration, so Fufa receives your orders and products for agents and your team.
 sidebar:
   order: 3
+video: https://youtu.be/GtxNv3VV_00
 ---
 
 Your Magento store is connected to Fufa. Orders and products flow in, so your AI agents and your team can look up orders and recommend products in conversations.

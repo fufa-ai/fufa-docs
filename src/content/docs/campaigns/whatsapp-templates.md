@@ -3,6 +3,7 @@ title: Create a WhatsApp template
 description: Write a WhatsApp message template from scratch or from the library, add a header, buttons and contact details, and submit it to Meta for approval.
 sidebar:
   order: 2
+video: https://youtu.be/ooIES59egzs
 ---
 
 You have a WhatsApp template that Meta has approved. You use it to send campaigns, and to message a customer when it's been more than 24 hours since they last wrote to you.
