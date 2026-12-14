@@ -3,6 +3,7 @@ title: Install Fufa on your phone
 description: Add Fufa to the home screen of your iPhone or Android phone, or install it on your computer, so it opens like an app and can send you notifications.
 sidebar:
   order: 3
+video: https://youtu.be/6DGZfIgneEQ
 ---
 
 Fufa sits on your home screen and opens full screen, like any other app. You can answer customers on the go and get [notifications](/inbox/notifications/) when new messages arrive.
