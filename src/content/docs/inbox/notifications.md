@@ -3,6 +3,7 @@ title: Turn on notifications
 description: Choose which conversations notify you, and get alerts in Fufa, on your computer or phone, and by email, so you never miss a customer's message.
 sidebar:
   order: 3
+video: https://youtu.be/ylf2F-OH94c
 ---
 
 Fufa tells you when a customer writes to you, when a conversation is assigned to you, and when a message you sent fails. You choose where each alert reaches you: in Fufa, as a notification on your computer or phone, or by email.
