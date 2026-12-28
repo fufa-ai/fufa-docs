@@ -99,7 +99,7 @@ Turn its channels off on the **Deploy** page, or switch off **Agent is active** 
 
 ### Can the agent answer phone calls?
 
-Yes. Turn on **Enable voice** on the agent's **Voice** page, choose a voice, language and greeting, then [connect a phone number](/channels/phone/).
+Yes. Turn on **Answer calls** on the agent's **Voice** page, choose a voice, language and greeting, then [connect a phone number](/channels/phone/).
 
 ### Can I have more than one agent?
 
