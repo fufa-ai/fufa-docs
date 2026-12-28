@@ -20,6 +20,10 @@ Open **Commerce → Catalog**. Each product shows its image, **Title**, **Status
 
 AI agents use this catalog to recommend products and answer questions about price and stock.
 
+### See what Fufa knows about a product
+
+Fufa also reads each product's page on your store, so agents can answer questions your catalog doesn't cover, such as ingredients or washing care. Select a product and look under **What Fufa knows**. If you've changed the page, select **Read page again**. You need the **Owner**, **Admin** or **Supervisor** role for that.
+
 ## Look up orders
 
 Open **Commerce → Orders**. Each order shows the **Customer**, **Items**, **Total**, **Payment** and **Fulfillment** status, and **Delivery** tracking where your store provides it. If you have more than one store, choose one under **All stores**.
@@ -57,5 +61,6 @@ No. Fufa keeps a synced copy for your agents and your team. Change products and 
 ## Related
 
 - [Connect Shopify](/commerce/shopify/)
+- [Recommend products with a feed](/commerce/product-feeds/)
 - [Turn on pre-built automations](/workflows/automations/)
 - [Build reports and dashboards](/reports/reports-and-dashboards/)

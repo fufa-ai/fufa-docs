@@ -20,7 +20,7 @@ Open **Reports**. Under **Dashboards**, every workspace has:
 - **AI agent**: conversations and people the AI agent talked to, its dead ends, what people ask it, and the revenue it influenced.
 - **Campaigns**: messages sent, read rate and click rate, by campaign, and why messages failed.
 - **Revenue by source**: revenue, orders, average order value, influenced revenue by source, and top products.
-- **Automations**: automation runs, failure rate and credits used.
+- **Automations**: automation runs, failure rate and what they spent.
 
 Your own dashboards are listed under **Your dashboards**.
 
@@ -32,7 +32,7 @@ Your own dashboards are listed under **Your dashboards**.
 
    ![New report, step 1: What do you want to know? with popular reports and a live preview](../../../assets/screens/reports/reports-and-dashboards/new-report.png)
 
-2. **Pick a number**: under **What do you want to know?**, start from a popular report or choose a number, such as **Conversations opened**, **First response time**, **Resolved by the AI agent**, **Read rate**, **Orders** or **Influenced revenue**.
+2. **Pick a number**: under **What do you want to know?**, start from a popular report or choose a number, such as **Conversations opened**, **First response time**, **Resolved by the AI agent**, **Read rate**, **Orders** or **Influenced revenue**. If you've [connected Meta Ads](/workspace/meta-ads/), your ad numbers are under **Ads and attribution**.
 3. **Shape it**: choose **Split by**, for example by channel or agent, or **No split**. Under **Only include**, choose **Everything** or **Contacts in a segment**, and pick the **Period**. The preview updates as you go.
 4. **How it looks**: choose how it's **Shown as**. Fufa picks the chart that fits your split, and switches off charts that would show it wrongly.
 5. **Save**: enter a **Report name** and choose where to **Add to dashboard**. Saving to a ready-made dashboard makes your own copy of it. Choose **Who can see it**: **Everyone in the workspace** or **Only me**.
@@ -67,6 +67,7 @@ Yes. The same reports can be asked for in plain words from Claude or ChatGPT onc
 
 ## Related
 
+- [Connect Meta Ads](/workspace/meta-ads/)
 - [Catalog, orders and carts](/commerce/catalog/)
 - [Send a WhatsApp campaign](/campaigns/send-a-campaign/)
 - [Create an agent](/agents/create-an-agent/)

@@ -27,7 +27,7 @@ The workflow opens on the canvas as a draft.
 
 ## Build it on the canvas
 
-1. **Pick the trigger.** In **Select Trigger**, choose what starts a run, from **Built-in** or **Ecommerce**. For example, **Message received**, **Contact created**, **Order created** or **Cart abandoned**. Set its options, such as which channels or store it listens to.
+1. **Pick the trigger.** In **Select Trigger**, choose what starts a run, from **Built-in** or **Ecommerce**. For example, **Message received**, **Contact created**, **Schedule**, **Order created** or **Cart abandoned**. Set its options, such as which channels or store it listens to.
 2. **Add steps.** Drag from the dot on a step's right edge, labelled **Then, do the following** or **Next Step**, and drop it on an empty part of the canvas. In **Add Node**, search for what you need: an action such as **Send email** or **Add contact tag**, a condition such as **If else** or **Check tag**, or a **Delay**.
 
    ![The Add Node list with built-in actions such as Send message, Send email and Add contact tag](../../../assets/screens/workflows/create-a-workflow/add-node.png)
@@ -60,6 +60,14 @@ Only with an approved template. Use the WhatsApp template action. Free-form What
 ### Can a workflow hand a conversation to an AI agent?
 
 Yes. Add the AI agent step and choose the agent. Agents you turn on from an agent's **Deploy** page also run as workflows, marked **Managed on the agent's Deploy page**. Change those from the agent, not the canvas.
+
+### Can a workflow call a customer?
+
+Yes. Add the **Voice call** step and choose the **Voice Number**. Its **Answering agent** makes the call. Under **Call context**, tell the agent what the call is about. Under **Outputs**, describe the results you care about, and each one gets its own path. Under **Data to collect**, add what the agent should find out, so later steps can use it. To call a whole list, send a [call campaign](/campaigns/call-campaigns/) instead.
+
+### How do I send a different message for each product?
+
+Use the **AI message** step. Fufa writes a WhatsApp message for each product, and each customer gets the one for what they left or bought. See [Send AI-written product messages](/workflows/ai-messages/).
 
 ### How do I use Google Sheets in a workflow?
 

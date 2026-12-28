@@ -22,15 +22,18 @@ Fufa tells you when a customer writes to you, when a conversation is assigned to
 
    | Event | When it notifies you |
    | --- | --- |
-   | **Conversations assigned to me** | New incoming messages in conversations assigned to you. |
-   | **Unassigned conversations** | New incoming messages in unassigned conversations you can access. |
-   | **Conversation assignment** | When a conversation is assigned to you. |
-   | **Message delivery failed** | When a message you sent could not be delivered. |
+   | **Assigned to me** | A conversation is assigned to you, by a teammate or automatically. This includes when an AI agent hands it to you. |
+   | **Messages in my conversations** | A customer writes in a conversation assigned to you. |
+   | **Messages in unassigned conversations** | A customer writes, and no teammate or AI agent has the conversation. Fufa waits 20 seconds first. |
+   | **Failed messages** | A message you sent couldn't be delivered. |
+   | **All new conversations** | Any new conversation starts in your inboxes, even if a teammate or AI agent has it. |
+
+   The two events about unassigned and new conversations are shown only if your role can see all conversations.
 
 3. Turn each switch on or off. Turn all three off to stop being notified about an event.
 4. Select **Save**. Fufa shows **Notifications settings updated**.
 
-**In-app** and **Desktop / Mobile** start on for every event. **Email** starts off.
+**In-app** and **Desktop / Mobile** start on for every event except **All new conversations**, which starts off. **Email** starts off.
 
 ## Allow notifications on this device
 
@@ -73,7 +76,7 @@ On iPhone and iPad, notifications only work when Fufa is installed on your home 
 
 ### Why don't I get notified about every new message?
 
-Fufa notifies you about new messages in conversations assigned to you, and in unassigned conversations if your role can see all conversations in that inbox. If an AI agent is handling a conversation, nobody is notified, because the agent is replying. You're notified again once the conversation is handed to your team.
+Fufa notifies you about new messages in conversations assigned to you, and in unassigned conversations if your role can see all conversations in that inbox. If an AI agent is handling a conversation, nobody is notified, because the agent is replying. You're notified once the conversation is handed to your team. To hear about every new conversation anyway, turn on **All new conversations**.
 
 ### When do email notifications arrive?
 

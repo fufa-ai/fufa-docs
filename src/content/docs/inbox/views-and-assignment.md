@@ -18,10 +18,11 @@ Open **Inbox**. Each inbox in the left panel opens to these views:
 
 | View | What it shows |
 | --- | --- |
-| **All conversations** | Every conversation in the inbox. |
+| **All conversations** | Every conversation in the inbox, except those where only a campaign has written or called. |
 | **Assigned to me** | Conversations assigned to you. |
 | **Unassigned** | Conversations no teammate owns yet. |
 | **Unread** | Conversations with messages nobody has read. |
+| **Campaigns** | Conversations where only a campaign has written or called so far. |
 | **Watchlist** | Conversations you've highlighted to keep an eye on. |
 | **Trash** | Conversations moved to trash. |
 | **Spam** | Conversations reported as spam. |
@@ -29,6 +30,14 @@ Open **Inbox**. Each inbox in the left panel opens to these views:
 Above the list, switch between **Open**, **Snoozed** and **Closed**, and choose **Sort by** **Latest**, **Oldest** or **Priority**.
 
 ![The inbox views and the conversation list with Open, Snoozed and Closed tabs](../../../assets/screens/inbox/views-and-assignment/views.png)
+
+### See what happened after a campaign
+
+A campaign can start thousands of conversations, so they wait in **Campaigns** instead of filling your list. When a customer replies, the conversation moves to **All conversations** like any other. Conversations from a [call campaign](/campaigns/call-campaigns/) move when the person is a qualified lead, wants a callback, or contacts you.
+
+In **Campaigns**, the tabs are **All**, **No reply**, **Replied** and **Failed**. To see one campaign, choose it from **All campaigns**.
+
+### Highlight a conversation
 
 To add a conversation to **Watchlist**, open it and choose **Highlight** from the conversation menu. Choose **Unhighlight** to remove it.
 
@@ -82,5 +91,6 @@ Saved views are stored in the workspace, so everyone with access to the inbox se
 ## Related
 
 - [Reply from the inbox](/inbox/reply/)
+- [Close quiet conversations](/workspace/settings/#close-quiet-conversations)
 - [Turn on notifications](/inbox/notifications/)
 - [Start a new conversation](/inbox/new-message/)

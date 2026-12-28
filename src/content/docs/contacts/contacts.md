@@ -50,7 +50,17 @@ When two contacts are the same person, for example one from WhatsApp and one fro
 2. Choose **Merge**.
 3. In **Merge contacts**, choose which contact to keep and select **Merge contacts**.
 
-Fufa keeps one contact and moves the other's conversations, orders, tags and details to it. The other contact is deleted. Fufa also flags likely duplicates on a contact, so you can merge them or select **Dismiss**.
+Fufa keeps one contact and moves the other's conversations, orders, tags and details to it. The other contact is deleted.
+
+### Review the duplicates Fufa finds
+
+When Fufa spots contacts that share an email or phone number, a line above the list says how many possible duplicates there are.
+
+1. Select **Review**.
+2. Choose the contact to keep. Fufa suggests the one with more details.
+3. Select **Merge & next**. If they're different people, select **Not a duplicate**. To decide later, select **Skip**.
+
+The next pair opens until there are none left.
 
 ## Export contacts
 

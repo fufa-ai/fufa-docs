@@ -6,7 +6,7 @@ sidebar:
 video: https://youtu.be/0JEaN6nnzS0
 ---
 
-The Fufa MCP server lets an AI client such as Claude work in your Fufa workspace for you. It can read and change your agents, conversations, contacts, campaigns, WhatsApp templates, workflows and reports. This page lists every tool it offers, in one line each, so you know what to ask for.
+The Fufa MCP server lets an AI client such as Claude work in your Fufa workspace for you. It can read and change your agents, conversations, contacts, campaigns, WhatsApp and email templates, workflows and reports. This page lists every tool it offers, in one line each, so you know what to ask for.
 
 You don't call tools by name. Ask in plain words, such as "Pause last week's campaign", and the client picks the tools it needs.
 
@@ -28,7 +28,7 @@ When a tool needs your approval, the client shows you the tool and the values it
 ![Claude asking to use the Organization set active tool from Fufa AI, showing the organization id it will send, with Decline, Always allow and Allow once buttons](../../../assets/screens/mcp/tools/01-approval-prompt.webp)
 
 :::caution
-Tools that message customers, such as sending a campaign or replying in a conversation, send real messages and are charged like messages sent from Fufa. Set them to need your approval in your client.
+Tools that message customers, such as sending a campaign, making a test call or replying in a conversation, reach real people and are charged as if you did it in Fufa. Set them to need your approval in your client.
 :::
 
 ## Workspace
@@ -101,6 +101,7 @@ Tools that message customers, such as sending a campaign or replying in a conver
 | `contact_update` | Changes a contact's details and custom fields. | Makes changes |
 | `contact_add_tag` | Adds a tag to a contact. | Makes changes |
 | `contact_remove_tag` | Removes a tag from a contact. | Makes changes |
+| `contact_set_do_not_call` | Records that a contact doesn't want calls, so no campaign calls them. Only a person can undo it, in the app. | Makes changes |
 | `contact_set_opt_in` | Records whether contacts agreed to receive marketing messages. | Asks first |
 | `contact_delete` | Deletes a contact. | Asks first |
 
@@ -125,10 +126,12 @@ Tools that message customers, such as sending a campaign or replying in a conver
 | `campaign_get` | Shows one campaign's channel, segment, template, schedule and status. | Reads only |
 | `campaign_estimate_recipients` | Estimates how many contacts a segment would reach, and how many are opted in and reachable. | Reads only |
 | `campaign_list_draft_recipients` | Lists the contacts on a draft campaign's recipient list. | Reads only |
-| `campaign_get_stats` | Shows how many messages were sent, delivered, read and clicked. | Reads only |
+| `campaign_get_stats` | Shows how many messages were sent, delivered, read and clicked, or how a call campaign is going and what it has spent. | Reads only |
 | `campaign_get_analytics` | Shows a campaign's full results, including revenue from orders it brought in. | Reads only |
 | `campaign_list_broadcasts` | Lists each recipient with the delivery status of their message. | Reads only |
 | `campaign_get_broadcast_count` | Counts recipients, optionally only those with one status such as read or undelivered. | Reads only |
+| `campaign_list_calls` | Lists the people a call campaign called, with the result of each one's last call. | Reads only |
+| `campaign_get_call` | Shows one campaign call: its status, answers, summary and transcript. | Reads only |
 | `campaign_create_draft` | Starts a new campaign as an empty draft. | Makes changes |
 | `campaign_update` | Sets a draft's name, channel, template, audience and schedule. | Makes changes |
 | `campaign_add_recipients` | Adds contacts to a draft's recipient list. | Makes changes |
@@ -138,9 +141,11 @@ Tools that message customers, such as sending a campaign or replying in a conver
 | `campaign_duplicate` | Copies a campaign into a new draft. | Makes changes |
 | `campaign_retarget` | Creates a follow-up draft aimed at some of a finished campaign's recipients, such as those who didn't read it. | Makes changes |
 | `campaign_pause` | Pauses a running campaign. | Makes changes |
+| `campaign_set_lead_result` | Corrects whether a call found a qualified lead. | Makes changes |
+| `campaign_test_call` | Calls one phone number with a call campaign's agent as a test. The call is real and charged. | Asks first |
 | `campaign_send_test` | Sends the campaign's message to one contact as a test. The message is real and charged. | Asks first |
-| `campaign_send` | Sends a campaign to its whole audience, now or at its scheduled time. | Asks first |
-| `campaign_resume` | Resumes a paused campaign and sends the remaining messages. | Asks first |
+| `campaign_send` | Sends a campaign to its whole audience, or starts calling them, now or at its scheduled time. | Asks first |
+| `campaign_resume` | Resumes a paused campaign and sends the remaining messages or calls. | Asks first |
 | `campaign_cancel` | Cancels a scheduled campaign before it starts sending. | Asks first |
 | `campaign_delete` | Deletes a campaign and its results. | Asks first |
 
@@ -158,11 +163,27 @@ Tools that message customers, such as sending a campaign or replying in a conver
 | `whatsapp_template_submit` | Sends a draft to WhatsApp for approval. It can no longer be edited after. | Asks first |
 | `whatsapp_template_delete` | Deletes a template in Fufa and on WhatsApp. | Asks first |
 
+## Email templates
+
+| Tool | What it does | Effect |
+| --- | --- | --- |
+| `email_template_list` | Lists your email templates, and whether an email campaign can use each one. | Reads only |
+| `email_template_get` | Shows one email template in full. | Reads only |
+| `email_template_list_presets` | Lists the ready-made email designs to start from. | Reads only |
+| `email_template_preview` | Shows a template as a customer would see it. Sends nothing. | Reads only |
+| `brand_kit_get` | Shows the logo, colours, font and footer your emails use. | Reads only |
+| `email_template_create` | Saves a new email template. | Makes changes |
+| `email_template_update` | Changes an email template. Workflows and unsent campaigns that use it change too. | Makes changes |
+| `email_template_duplicate` | Copies an email template. | Makes changes |
+| `email_template_set_archived` | Archives an email template, or brings it back. | Makes changes |
+
 ## Channels
 
 | Tool | What it does | Effect |
 | --- | --- | --- |
-| `channel_account_list` | Lists your connected accounts for one channel, such as WhatsApp, Instagram or website chat. | Reads only |
+| `channel_account_list` | Lists your connected accounts for one channel, such as WhatsApp, Instagram, phone or website chat. | Reads only |
+| `email_sender_list` | Lists the email addresses you can send from, and which are on your own verified domain. | Reads only |
+| `channel_account_set_channel_limit` | Sets how many calls at once a phone number can take. | Makes changes |
 
 ## Store
 
@@ -228,12 +249,29 @@ Tools that message customers, such as sending a campaign or replying in a conver
 | --- | --- | --- |
 | `report_catalog` | Lists every metric you can report on and how each can be split, such as by channel or agent. | Reads only |
 | `report_query` | Runs a report and returns totals, trends over time or a comparison with the previous period. | Reads only |
+| `report_cohorts` | Groups customers by when or how they first bought, and shows how many came back and what they spent. | Reads only |
+
+## Ads
+
+These work once you've [connected Meta Ads](/workspace/meta-ads/). None of them changes your ads in Meta.
+
+| Tool | What it does | Effect |
+| --- | --- | --- |
+| `ads_accounts` | Lists your ad accounts with their spend over 7 days, target cost and sync status. | Reads only |
+| `ads_overview` | Sums up your ads over a number of days: spend, click rate, and store revenue for what you spent. | Reads only |
+| `ads_entities` | Lists campaigns, ad sets or ads with their results and what to fix. | Reads only |
+| `ads_meta_assets` | Lists the ad accounts and Facebook pages your Meta login can use. | Reads only |
+| `ads_meta_pixels` | Lists the pixels of one ad account. | Reads only |
+| `ads_add_account` | Starts tracking an ad account in Fufa. | Makes changes |
+| `ads_update_account` | Changes an ad account's pixel, page, target cost or status in Fufa. | Makes changes |
+| `ads_sync_account` | Brings in the latest numbers from Meta now. | Makes changes |
+| `ads_record_conversion` | Records a real lead or order, and can report it to Meta. | Makes changes |
 
 ## Common questions
 
 ### Can Fufa MCP do everything the Fufa app can?
 
-No. It covers the everyday work in agents, conversations, contacts, campaigns, WhatsApp templates, web campaigns, workflows and reports. Connecting channels, billing, team invitations and workspace settings are done in the Fufa app.
+No. It covers the everyday work in agents, conversations, contacts, campaigns, WhatsApp and email templates, web campaigns, workflows and reports. Connecting channels, billing, team invitations and workspace settings are done in the Fufa app.
 
 ### Will the AI message my customers without asking?
 

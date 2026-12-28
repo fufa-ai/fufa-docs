@@ -1,68 +1,83 @@
 ---
-title: Billing and credits
-description: Choose or change your Fufa plan, see your available credits, buy more when you run low, and understand what uses credits, such as AI replies and voice calls.
+title: Billing and balance
+description: Choose or change your Fufa plan, see your balance and what it was spent on, add money when it runs low, and learn what uses it, such as AI replies.
 sidebar:
   order: 3
-video: https://youtu.be/DfWnBw5aW04
 ---
 
-You're on the plan that fits your business, and you know how many credits you have left. Credits pay for the AI work in Fufa, such as AI agent replies and voice calls.
+You're on the plan that fits your business, and you know how much you have left to spend. Your balance pays for AI replies, SMS and voice calls, each at a set price.
 
 ## Before you start
 
-- To change the plan or buy credits, you need the **Owner** or **Admin** role. The **Supervisor** role can view billing, and the **Agent** role doesn't see it.
+- To change the plan or add money, you need the **Owner** or **Admin** role. The **Supervisor** role can view billing, and the **Agent** role doesn't see it.
 
-## See your plan and credits
+## See your plan and balance
 
 Go to **Settings → Billing**. It shows:
 
 - Your **Current plan**, and when it **Renews**, or **Cancels** if you've cancelled.
-- **Available credits**, split into **Plan credits**, which come with your plan and reset on renewal, and **Purchased credits**, which never expire and aren't reset on renewal.
-- **Recent transactions**: plan renewal grants, credit purchases and usage, such as **AI usage debit** and **Voice call debit**.
+- Your **Balance**, in your workspace's currency, in two parts:
+  - **Included with your plan**: resets each time your plan renews.
+  - **Money you added**: never expires, and is used after your plan's part.
+- What you've used in this period: AI replies, SMS and voice minutes, with the amount spent on each.
+- **Recent transactions**: every charge, renewal and payment.
 
-![Billing with the current plan, available credits split into plan and purchased credits, and recent transactions](../../../assets/screens/workspace/billing/billing.png)
+## Know what uses your balance
+
+| What | How it's charged |
+| --- | --- |
+| AI replies | One charge each time an AI agent replies to a customer. |
+| SMS | One charge for each part. A long SMS is sent in several parts. |
+| Voice calls | By the minute, counted to the second. This includes test calls. |
+
+Replies your team writes don't use your balance.
+
+## Add money
+
+1. In **Settings → Billing**, select **Add money**.
+2. Choose an amount. Fufa shows roughly what it covers at today's prices.
+3. Select **Add** to confirm.
+
+The charge goes to your payment method on file. The money appears once the payment is confirmed.
+
+If your workspace is billed through the Shopify App Store, usage comes with your plan, and **Add money** isn't shown.
 
 ## Change your plan
 
 1. In **Settings → Billing**, select **Change plan**.
-2. Compare the plans and select **Choose** on the one you want.
-3. Confirm. Fufa shows **Plan updated**.
+2. Compare the plans. If you see **Have a discount code?**, select it to enter your code.
+3. Select **Choose** on the plan you want, and confirm.
 
-The new credit allowance applies right away. A price change takes effect on your next billing date.
-
-## Buy credits
-
-1. In **Settings → Billing**, select **Buy more credits**.
-2. In **Buy credits**, choose an amount and select **Buy** to confirm.
-
-The charge goes to your payment method on file. Credits appear once the payment is confirmed, and purchased credits never expire.
-
-If your workspace is billed through the Shopify App Store, credits come with your plan, and **Buy more credits** isn't shown.
+The new plan's usage applies right away. A price change takes effect on your next billing date.
 
 ## Check it works
 
-After a purchase, **Purchased credits** in **Settings → Billing** goes up, and a **Credit purchase** appears in **Recent transactions**.
+After you add money, **Money you added** goes up, and **Money added** appears in **Recent transactions**.
 
 ## Common questions
 
-### What happens when I run out of credits?
+### What happens when my balance runs out?
 
-AI replies and voice calls pause when credits reach zero. Your team can still reply from the inbox. Fufa shows **You're running low on credits** and **Almost out of credits** before that happens. Buy more credits, or wait for your plan to renew.
+AI replies, SMS and voice calls pause. Your team can still reply from the inbox. Fufa warns you first, with **Your balance is running low** and then **Your balance is almost used up**. Add money to start again right away, or wait for your plan to renew.
 
-### Do unused credits roll over?
+### Does unused usage carry over?
 
-Plan credits reset each billing cycle. Purchased credits never expire and stay in your balance until you use them.
+The part included with your plan resets each billing cycle. Money you added never expires, and stays until you use it.
+
+### What happened to credits?
+
+Your balance is now shown as money instead of credits, so you can see what each reply, SMS and call costs.
 
 ### Do AI agents count as seats?
 
 No. Seats are teammates who sign in to Fufa. AI agents don't use seats.
 
-### Can I change my plan later?
+### Can I limit what a call campaign spends?
 
-Yes. Upgrade or downgrade any time from **Settings → Billing**. The new credit allowance applies immediately, and price changes take effect on your next billing date.
+Yes. Every [call campaign](/campaigns/call-campaigns/) has a spending limit, and stops calling when it gets there.
 
 ## Related
 
 - [Invite your team](/workspace/team/)
 - [Roles and permissions](/workspace/roles/)
-- [Create an agent](/agents/create-an-agent/)
+- [Call a list with your AI agent](/campaigns/call-campaigns/)

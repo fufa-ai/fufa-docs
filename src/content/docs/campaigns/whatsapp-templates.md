@@ -2,7 +2,7 @@
 title: Create a WhatsApp template
 description: Write a WhatsApp message template from scratch or from the library, add a header, buttons and contact details, and submit it to Meta for approval.
 sidebar:
-  order: 2
+  order: 5
 video: https://youtu.be/ooIES59egzs
 ---
 
@@ -37,7 +37,7 @@ You have a WhatsApp template that Meta has approved. You use it to send campaign
 ## Design the message
 
 1. Optionally add a **Header**: **Headline**, **Image**, **Video** or **PDF**.
-2. Write the **Message Body**. Type `{{` to insert a contact attribute, such as the customer's first name.
+2. Write the **Message Body**. Type `{{` to insert a contact attribute, such as the customer's first name. Don't type numbered placeholders such as `{{1}}`. Fufa warns you if you do, because it can't tell what to fill in.
 3. Optionally **Add footer**, a short line under the message.
 4. Optionally add buttons, such as a link to your website, a phone number, or **Copy Code** for a discount code. Turn on **Track clicks** on a link button to see who tapped it in your campaign results.
 

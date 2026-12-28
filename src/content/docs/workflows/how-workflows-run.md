@@ -24,9 +24,17 @@ Open **Workflows**. Its sidebar has:
 
 Every workflow starts with one **trigger**, the event that starts a run. For example, a customer sends a message, a contact is created, an order is placed or fulfilled, or a cart is abandoned. Each time the event happens, a new run starts for that contact.
 
+Some triggers start in other ways:
+
+- **Schedule** runs at a set time, or every few minutes or hours, on the days you choose. These runs have no contact, so use them for team alerts and reports.
+- **Incoming voice call** runs after a phone call to your AI agent ends.
+- **Campaign call ended** runs when a [call campaign](/campaigns/call-campaigns/) is done calling someone. You can limit it to one result, such as **Qualified** or **Wants a call back**.
+- **Shopflo event** runs when a shopper does something in your store, such as **Checkout clicked**. See [Connect your tools](/workspace/integrations/#connect-shopflo).
+- **Lead received** runs when someone fills in a lead form on your Facebook or Instagram ad. See [Connect Meta Ads](/workspace/meta-ads/#follow-up-on-lead-forms).
+
 From the trigger, the run follows the steps you've connected, one after another:
 
-- **Actions** do something: send a WhatsApp template, an email or a message, add a tag, assign or close the conversation, update the contact, call an HTTP endpoint, or hand over to an AI agent.
+- **Actions** do something: send a WhatsApp template, an email or a message, add a tag, assign or close the conversation, update the contact, call an HTTP endpoint, place an AI voice call, or hand over to an AI agent.
 - **Conditions** choose a path: by tag, attribute, segment, inbox, assignee, time of day, order details, or what the customer's message says.
 - **Waits** pause the run, for example for an hour or two days, then continue.
 
@@ -65,4 +73,5 @@ They can, if both reply to the same messages. When you publish a workflow that r
 
 - [Turn on pre-built automations](/workflows/automations/)
 - [Build a custom workflow](/workflows/create-a-workflow/)
+- [Send AI-written product messages](/workflows/ai-messages/)
 - [Create an agent](/agents/create-an-agent/)

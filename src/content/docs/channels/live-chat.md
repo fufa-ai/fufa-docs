@@ -49,6 +49,16 @@ All of these are optional. The **Live preview** shows changes before you select 
 
 To keep the chat off certain pages, such as checkout, add rules under **Hide widget on pages**.
 
+## Let visitors call from the chat
+
+Visitors can talk to your AI agent from your website, with no phone number needed.
+
+1. Turn on **Answer calls** on the agent's **Voice** page. See [Give an agent a voice](/agents/voice/).
+2. Open the live chat and go to **Access & leads**.
+3. Under **Permissions**, turn on **Allow voice calls**, then save.
+
+A call button appears in the chat. During a call, visitors see what's being said as text, and the products the agent talks about. They can mute, end the call, or go back to the chat while they talk. Calls are charged by the minute from your [balance](/workspace/billing/).
+
 ## Check it works
 
 Open your website in a private browser window. The chat button appears in the corner you chose. Send a message, and it shows up in your Fufa inbox.
@@ -74,5 +84,6 @@ Yes. [Create an agent](/agents/create-an-agent/) and turn on live chat on its **
 ## Related
 
 - [Connect WhatsApp](/channels/whatsapp/)
+- [Give an agent a voice](/agents/voice/)
 - [Reply from the inbox](/inbox/reply/)
 - [Connect Shopify](/commerce/shopify/)

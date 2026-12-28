@@ -18,7 +18,7 @@ Every conversation from every connected channel lands here: WhatsApp, live chat,
 
 ![The Fufa inbox: the sidebar, inbox views, the conversation list, a conversation and the contact's details](../../../assets/screens/start/tour/app.png)
 
-The views on the left are **All conversations**, **Assigned to me**, **Unassigned**, **Unread**, **Watchlist**, **Trash** and **Spam**. **All conversations** appears only for roles that can see every conversation: **Owner**, **Admin** and **Supervisor**. The **Agent** role sees only the conversations assigned to them.
+The views on the left are **All conversations**, **Assigned to me**, **Unassigned**, **Unread**, **Watchlist**, **Campaigns**, **Trash** and **Spam**. **All conversations** appears only for roles that can see every conversation: **Owner**, **Admin** and **Supervisor**. The **Agent** role sees only the conversations assigned to them.
 
 Start with [Reply from the inbox](/inbox/reply/) and [Views and assignment](/inbox/views-and-assignment/).
 
@@ -27,7 +27,7 @@ Start with [Reply from the inbox](/inbox/reply/) and [Views and assignment](/inb
 Everyone who has messaged you, or that you've imported, with their conversations, tags and attributes. In a store workspace, this section is called **Customers**.
 
 - **All Contacts** lists everyone.
-- **Subscribers** lists the contacts who have opted in to marketing messages.
+- **Subscribers** lists the contacts who have opted in to WhatsApp marketing messages.
 - **Imports** shows each CSV import you've run.
 - Your segments are listed below them. Select **Create Segment** to add one.
 
@@ -35,13 +35,13 @@ See [Manage contacts](/contacts/contacts/) and [Group contacts into segments](/c
 
 ## Campaigns
 
-Message many customers at once.
+Reach many customers at once.
 
-- **WhatsApp** sends a campaign with an approved template to a list or segment.
+- **WhatsApp, email & calls** sends a WhatsApp message or an email to a list or segment, or has your AI agent call them.
 - **Web** shows a campaign on your website.
 - **Opt-in methods → Popups** collects opt-ins on your site.
 
-The **Supervisor** role doesn't see Campaigns. See [Send a WhatsApp campaign](/campaigns/send-a-campaign/).
+The **Supervisor** role doesn't see Campaigns. See [Send a WhatsApp campaign](/campaigns/send-a-campaign/), [Send an email campaign](/campaigns/email-campaigns/) and [Call a list with your AI agent](/campaigns/call-campaigns/).
 
 ## Workflows
 

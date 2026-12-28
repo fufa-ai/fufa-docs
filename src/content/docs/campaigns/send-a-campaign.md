@@ -17,12 +17,12 @@ Your opted-in customers get a WhatsApp message from your business number. You se
 
 ## Create the campaign
 
-1. Open **Campaigns**, select **WhatsApp**, then **New campaign**. Fufa creates a draft and walks you through five steps. Select **Next** after each one. To finish later, select **Save and exit** at any step.
+1. Open **Campaigns**, select **WhatsApp, email & calls**, then **New campaign**. Fufa creates a draft and walks you through five steps. Select **Next** after each one. To finish later, select **Save and exit** at any step.
 2. **Details**: enter a **Campaign name** your team will recognise, and an optional **Description**.
 
    ![Step 1, What is your campaign about?, with Campaign name and Description](../../../assets/screens/campaigns/send-a-campaign/details.png)
 
-3. **Message**: choose the **WhatsApp number** to send from and the **WhatsApp template**. Only approved templates can be sent. Under **Customize message**, fill in what the template needs, such as a header image, the text for each variable, an offer's expiry or a coupon code. The preview shows what customers will see.
+3. **Message**: under **Channel**, choose **WhatsApp**. Then choose the **WhatsApp number** to send from and the **WhatsApp template**. Only approved templates can be sent. Under **Customize message**, fill in what the template needs, such as a header image, the text for each variable, an offer's expiry or a coupon code. The preview shows what customers will see.
 
    ![Step 2, Build your message, with a WhatsApp number, an approved template and its preview](../../../assets/screens/campaigns/send-a-campaign/message.png)
 
@@ -51,7 +51,15 @@ Your opted-in customers get a WhatsApp message from your business number. You se
 
 4. Select **Activate**, then **Send now** or **Schedule** to confirm. To keep it as a draft instead, select **Save and exit**.
 
-**Smart Retry on WhatsApp** is always on. It re-sends undelivered messages every 24 hours, because Meta limits how many marketing messages each person can receive.
+## Who gets skipped
+
+The **Schedule** step has three options:
+
+- **Skip active chats** is always on. It leaves out anyone whose chat is open and had a message in the last 24 hours, so a campaign doesn't interrupt a conversation.
+- **Skip people who just got a campaign** leaves out anyone who got another campaign from you in the last 24 hours. You can turn it off.
+- **Smart Retry on WhatsApp** is always on. It re-sends undelivered messages every 24 hours, because Meta limits how many marketing messages each person can receive.
+
+After the campaign is sent, open its skipped list to see each person and **Why we skipped** them. Select them and choose **New campaign for them** to reach them later.
 
 ## Follow the results
 
@@ -69,7 +77,7 @@ Send a test to your own number from the **Review** step. It arrives on your phon
 
 ### Why are fewer people receiving my campaign than are in my segment?
 
-Only opted-in contacts receive campaigns. The **Audience** step shows **Total matching** and **Opted in**. Only the opted-in number is sent. Meta may also hold back messages to people who have had many marketing messages recently, and Smart Retry tries those again every 24 hours.
+Only opted-in contacts receive campaigns. The **Audience** step shows **Total matching** and **Opted in**. Only the opted-in number is sent. People in an active chat, or who got another campaign in the last 24 hours, are skipped too. Meta may also hold back messages to people who have had many marketing messages recently, and Smart Retry tries those again every 24 hours.
 
 ### Why can't I pick my template?
 
@@ -77,7 +85,7 @@ Only templates Meta has approved can be sent. A new template shows **Waiting on 
 
 ### What happens when a customer replies to a campaign?
 
-The reply opens a conversation in your inbox, and your AI agent or your team answers it like any other message. Within 24 hours of their reply, you can write freely without a template.
+The conversation moves from the inbox's **Campaigns** view to **All conversations**, and your AI agent or your team answers it like any other message. Within 24 hours of their reply, you can write freely without a template.
 
 ### How is revenue counted?
 
@@ -86,5 +94,7 @@ Fufa counts paid orders from your connected store placed by people within 7 days
 ## Related
 
 - [Create a WhatsApp template](/campaigns/whatsapp-templates/)
+- [Send an email campaign](/campaigns/email-campaigns/)
+- [Call a list with your AI agent](/campaigns/call-campaigns/)
 - [Group contacts into segments](/contacts/segments/)
 - [Subscribers](/contacts/subscribers/)
