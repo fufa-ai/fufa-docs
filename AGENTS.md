@@ -12,12 +12,12 @@ The sidebar follows a new customer through the product. One folder per group und
 | `channels/` | Channels | One page per channel a customer can turn on today. |
 | `inbox/` | Inbox | Reply, assign, status, team hours and handover, canned responses, notifications. |
 | `contacts/` | Contacts | Contacts, tags, attributes, segments, subscribers, reviews. |
-| `campaigns/` | Campaigns | Send a campaign, WhatsApp and email templates, the opt-in popup, web campaigns. |
+| `campaigns/` | Campaigns | WhatsApp, email and call campaigns, WhatsApp and email templates, the opt-in popup, web campaigns. |
 | `agents/` | Agents | Create, knowledge, actions and connectors, test, deploy, voice. |
-| `workflows/` | Workflows | How a run moves, then only triggers and actions a customer sets up alone. |
-| `commerce/` | Commerce | Shopify, WooCommerce, Magento, catalog, orders, abandoned carts. |
+| `workflows/` | Workflows | How a run moves, AI-written messages, then only triggers and actions a customer sets up alone. |
+| `commerce/` | Commerce | Shopify, WooCommerce, Magento, catalog, orders, abandoned carts, product feeds, Instagram media. |
 | `reports/` | Reports | Reports and dashboards. |
-| `workspace/` | Workspace | Team and roles, billing and credits, workspace settings, integrations. |
+| `workspace/` | Workspace | Team and roles, billing and balance, workspace settings, integrations, Meta Ads. |
 | `mcp/` | Fufa MCP | What the MCP server can do, connecting Claude and other clients, example prompts. |
 
 A page shows up in the sidebar because its file exists. Set its position with `sidebar.order` in the frontmatter. A group with no pages stays hidden. When you add the first page to an empty group, restart `pnpm dev` so the group appears.
@@ -89,6 +89,8 @@ Every image comes from `scripts/capture/capture.py`, never from a manual screens
   <video class="fd-clip" src="/clips/agents/create-an-agent.webm" poster="/clips/agents/create-an-agent.jpg" autoplay muted loop playsinline aria-label="What the clip shows"></video>
   ```
 
+- The docs are public, so every shot is redacted before it's saved: emails and phone numbers become samples, profile photos are blurred, and the names in `FUFA_CAPTURE_NAMES` (for example `"Jane Doe=Priya Sharma,Jane=Priya"`) are swapped. Check each new shot for anything personal before committing it.
+- To shoot as a local account other than the test user, set `FUFA_CAPTURE_EMAIL` and `FUFA_CAPTURE_NAMES`. The first run opens a browser window for you to type the emailed code, then reuses the saved session. As the test user, set `FUFA_CAPTURE_OTP` to its fixed code. You can keep these in `.env`, which git ignores.
 - Run `python scripts/capture/capture.py <page>` from this folder with a Python that has Playwright, such as `../kb-worker/venv/bin/python`. Recording a clip creates real records in the local workspace, so use `--no-clips` while you iterate on screenshots.
 
 ## Videos
