@@ -2,7 +2,7 @@
 title: Upsell with web campaigns
 description: Show shoppers a popup after they add to cart on your Shopify store, suggesting products that go with it, with an optional discount Fufa creates for you.
 sidebar:
-  order: 4
+  order: 7
 video: https://youtu.be/Yoao7eMf4xI
 ---
 

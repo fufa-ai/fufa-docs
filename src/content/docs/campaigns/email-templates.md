@@ -1,12 +1,12 @@
 ---
 title: Design email templates
-description: Build branded emails from ready-made blocks such as products, order summaries and discount codes, then send them from the inbox or from your workflows.
+description: Build branded emails from ready-made blocks such as products, order summaries and discount codes, then send them from the inbox, a workflow or a campaign.
 sidebar:
-  order: 5
+  order: 4
 video: https://youtu.be/Kw9n1LAX9b8
 ---
 
-You have branded emails, such as a welcome, a seasonal sale or an abandoned cart reminder, built from ready-made blocks. You send them from an email conversation in the inbox, or automatically from a [workflow](/workflows/how-workflows-run/).
+You have branded emails, such as a welcome, a seasonal sale or an abandoned cart reminder, built from ready-made blocks. You send them from an email conversation in the inbox, automatically from a [workflow](/workflows/how-workflows-run/), or to a whole list in an [email campaign](/campaigns/email-campaigns/).
 
 ## Before you start
 
@@ -53,6 +53,7 @@ Switch between **Desktop** and **Mobile**, and use **Preview as** to see the ema
 
 - **From the inbox**: in an email conversation, type `/` in the composer and choose the template.
 - **From a workflow**: add a send email step to an automation, such as an abandoned cart flow, and pick the template.
+- **To a list of customers**: pick it in an [email campaign](/campaigns/email-campaigns/). Marketing templates that show an order or a cart can't be used there.
 
 The list shows where each template is **Used in**. Templates in use show how many automations use them.
 
@@ -76,6 +77,7 @@ Yes. Select **Archive** on its row. It moves to the **Archived** tab, and **Rest
 
 ## Related
 
+- [Send an email campaign](/campaigns/email-campaigns/)
 - [Connect email](/channels/email/)
 - [Workspace settings and brand kit](/workspace/settings/)
 - [How workflows run](/workflows/how-workflows-run/)

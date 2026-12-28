@@ -2,7 +2,7 @@
 title: Collect opt-ins with a popup
 description: Show a popup on your Shopify store that collects visitors' email or phone, with an optional coupon, and adds them to Fufa as subscribers for your campaigns.
 sidebar:
-  order: 3
+  order: 6
 video: https://youtu.be/h66aEBDsztA
 ---
 
