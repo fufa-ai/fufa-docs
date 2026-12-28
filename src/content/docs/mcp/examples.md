@@ -42,6 +42,18 @@ The client creates the agent with `agent_create_from_description`, teaches it wi
 
 The client finds the segment with `segment_list` (or builds one with `contact_filter_metadata` and `segment_create` if you describe the audience instead), checks its size with `campaign_estimate_recipients`, and sets up the draft with `campaign_create_draft` and `campaign_update`. The test with `campaign_send_test` asks you first. Nothing goes out to customers until you ask it to send and approve `campaign_send`.
 
+## Send an email campaign
+
+> Write a short email about our new winter collection, with three products and a button to shop it. Show me a preview, then set up an email campaign to my "Newsletter" segment. Don't send it yet.
+
+The client looks at your brand with `brand_kit_get`, starts from a design in `email_template_list_presets`, saves the email with `email_template_create` and shows it with `email_template_preview`. It finds a verified address with `email_sender_list`, then sets up the draft with `campaign_create_draft` and `campaign_update`.
+
+## Follow up on a call campaign
+
+> How did yesterday's call campaign go? List everyone who wants a callback, with a line on what each person said.
+
+The client reads the results with `campaign_get_stats` and `campaign_list_calls`, and opens a call with `campaign_get_call` when you want the details.
+
 ## Write a WhatsApp template
 
 > Write a WhatsApp utility template that tells customers their order has shipped, with their first name and a tracking link. Show it to me before submitting.

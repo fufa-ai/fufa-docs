@@ -1,6 +1,6 @@
 ---
 title: Workspace settings and brand kit
-description: Set your own name, photo and language, your workspace's name and logo, and the brand kit of logo, colours, font and footer that every Fufa email uses.
+description: Set your profile and language, your workspace's name and logo, when quiet conversations close, and the brand kit that every Fufa email uses.
 sidebar:
   order: 4
 video: https://youtu.be/PxTYe14HjlQ
@@ -11,7 +11,7 @@ Your profile, your workspace and your emails look the way you want. Customers an
 ## Before you start
 
 - Anyone can change their own profile.
-- To change the workspace name and logo, you need the **Owner** or **Admin** role.
+- To change the workspace name and logo, the voice provider, or when conversations close, you need the **Owner** or **Admin** role.
 - To change the brand kit, you need the **Owner**, **Admin** or **Supervisor** role.
 
 ## Update your profile
@@ -33,6 +33,30 @@ Your **Email** is the address you sign in with, so it can't be changed here.
 3. Select **Save**. Fufa shows **Workspace updated**.
 
    ![Workspace settings with Logo and Workspace name](../../../assets/screens/workspace/settings/workspace.png)
+
+The same page has your **Voice provider**, which runs your AI agents' calls. Read [what changes when you switch](/agents/voice/#change-the-voice-provider) first.
+
+## Close quiet conversations
+
+Fufa can close conversations nobody has written in for a while, so your open list shows only the ones that still need you.
+
+1. Go to **Settings → Workspace → Conversations**.
+2. Turn on **Close quiet conversations**.
+3. Under **Close after**, enter how many days with no messages, from 1 to 90.
+4. Fufa shows how many conversations will close. Select **Save changes**.
+
+| Conversation | What happens |
+| --- | --- |
+| Your side sent the last message | It closes. |
+| The customer wrote last | It stays open, because they're waiting for you. |
+| Snoozed | It stays snoozed. |
+| Only a campaign has written | It stays in **Campaigns**. |
+
+Closed conversations stay in **Closed** and in the customer's history. If the customer writes again, a new conversation starts.
+
+:::caution
+Workflows that run when a conversation closes will run for each one, and some may message the customer. Check them before you turn this on.
+:::
 
 ## Set up your brand kit
 

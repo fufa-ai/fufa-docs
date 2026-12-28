@@ -36,13 +36,14 @@ You know what each role can do before you give it to a teammate. Every person in
 | Segments | Full | Full | Edit | View |
 | Canned responses | Full | Full | Edit | View |
 | Email templates and brand kit | Full | Full | Edit | View |
-| Campaigns and web campaigns | Full | Full | No access | View |
+| WhatsApp, email, call and web campaigns | Full | Full | No access | View |
 | Opt-in popups | Full | Full | Full* | View |
 | AI agents | Full | Full | Edit | View and create |
 | Agent knowledge | Full | Full | Edit | View |
 | Data connectors | Full | Full | Full | View |
-| Workflows | Full | Full | Edit | View |
+| Workflows, AI messages and product feeds | Full | Full | Edit | View |
 | Reports | Full | Full | Edit | View |
+| Meta Ads accounts | Full | Full | Edit | View |
 | Commerce | View | View | View | View |
 | Billing | Full | Full | View | No access |
 | Team | Full | Full | View | View |
@@ -63,7 +64,7 @@ Ask a teammate to sign in after you change their role. Their sidebar shows only 
 
 ### Why can't a Supervisor see Campaigns?
 
-The Supervisor role doesn't include campaigns, so the section is hidden. Campaigns message many customers at once and cost money with Meta, so only **Owner** and **Admin** send them.
+The Supervisor role doesn't include campaigns, so the section is hidden. Campaigns reach many customers at once and cost money, so only **Owner** and **Admin** send them.
 
 ### What's the difference between Owner and Admin?
 
@@ -77,4 +78,4 @@ Only the conversations assigned to them, in the inboxes they've been given under
 
 - [Invite your team](/workspace/team/)
 - [Find your way around Fufa](/start/tour/)
-- [Billing and credits](/workspace/billing/)
+- [Billing and balance](/workspace/billing/)
